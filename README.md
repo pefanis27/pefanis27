@@ -123,7 +123,7 @@ Uniting the **AI First-Steps Academy** ("From Zero to Light"), interactive mathe
       <br /><strong><a href="https://github.com/pefanis27/Educational_Content_Studio_En">AI Educational Content Studio (Ver 2.0)</a></strong>
       <br /><sub>Scientific assistant for official Ollama Cloud models featuring deep thinking streams, dual-model ensemble workflows, LaTeX &amp; molecular rendering, native vision analysis, and PDF / DOCX scientific exports.</sub>
       <br /><br />
-      <a href="https://github.com/pefanis27/Educational_Content_Studio_En">Showcase &amp; PDFs</a> • <a href="https://github.com/pefanis27/Educational_Content_Studio_En/blob/main/docs/User_Manual_AI_Educational_Content_Studio_En_Ver_2_0.pdf">User Manual PDF</a> • <a href="https://payhip.com/ApplicationsProjectsAIwithLargeLanguageModelsLLMs">Payhip Store</a>
+      <a href="https://github.com/pefanis27/Educational_Content_Studio_En">Showcase &amp; PDFs</a> • <a href="https://github.com/pefanis27/Educational_Content_Studio_En/blob/main/docs/AI_Educational_Content_Studio_En_Ver_2_0.pdf">Overview PDF</a> • <a href="https://github.com/pefanis27/Educational_Content_Studio_En/blob/main/docs/User_Manual_AI_Educational_Content_Studio_En_Ver_2_0.pdf">User Manual PDF</a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/pefanis27/Create_LLMs_Studio">
