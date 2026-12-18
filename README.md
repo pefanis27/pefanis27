@@ -21,29 +21,134 @@
 
 ---
 
-## Open Educational Portals (CC BY-NC-SA 4.0)
+## Flagship Initiative: Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum
 
-All open educational ecosystems are bilingual (EL & EN), completely free, and accessible with zero registration:
+<div align="center">
+  <p><strong>Bilingual (English &amp; Greek) Open Educational Ecosystem • Version 14.0 • Free &amp; Open Access (CC BY-NC-SA 4.0)</strong></p>
+  <p>
+    <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Launch_Open_Portal_(EN)-Live_App-0284C7?style=for-the-badge" alt="Open Portal EN" /></a>
+    <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Άνοιγμα_Portal_(EL)-Ελληνικά-0F766E?style=for-the-badge" alt="Open Portal EL" /></a>
+    <a href="https://github.com/pefanis27/Artificial-Intelligence"><img src="https://img.shields.io/badge/GitHub_Hub-Artificial_Intelligence-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" /></a>
+  </p>
+  <p>
+    <a href="https://doi.org/10.5281/zenodo.25328616"><img src="https://img.shields.io/badge/Zenodo_Archive-10.5281%2Fzenodo.25328616-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo Archive" /></a>
+    <a href="https://doi.org/10.5281/zenodo.25224330"><img src="https://img.shields.io/badge/Scientific_Preprint-10.5281%2Fzenodo.25224330-334155?style=flat-square&logo=zenodo&logoColor=white" alt="Scientific Preprint" /></a>
+    <a href="https://doi.org/10.24433/CO.5177558.v2"><img src="https://img.shields.io/badge/IEEE_Code_Ocean_v2-10.24433%2FCO.5177558.v2-1D4ED8?style=flat-square" alt="IEEE Code Ocean v2" /></a>
+    <a href="https://www.merlot.org/merlot/viewMaterial.htm?id=824241702"><img src="https://img.shields.io/badge/MERLOT_CSU-ID_824241702-92400E?style=flat-square" alt="MERLOT" /></a>
+  </p>
+  <a href="https://artificial-intelligence-uop.pages.dev/">
+    <img src="./assets/hero-open-portal-ai.jpg" alt="Open Portal: Artificial Intelligence, Deep Learning, LLMs & Quantum (Version 14.0)" width="100%" />
+  </a>
+</div>
 
-| Educational Portal | Focus & Highlights | Direct Links & Registries |
+<br />
+
+Uniting the **AI First-Steps Academy** ("From Zero to Light"), interactive mathematical visualizations and scientific simulators (spanning Backpropagation, Self-Attention, LLMs, Fine-Tuning, Quantization, 1.42 GHz Radio Astronomy with live acoustic synthesis, and Quantum Computing), the **Models Manager** Computer Vision MLOps studio (Grad-CAM, Confusion Matrix, SHA-256 Hashing, INT8), executable **Python 3.12+ & PyTorch** laboratories, a curated Primary Literature Reading Studio, and the **Starlight 1980** poetic sanctuary.
+
+### 4K @ 60fps Video Showcases
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=eQKDgg7daPw">
+        <img src="./assets/ai-documentary-cover.jpg" alt="Full 4K60 Educational Documentary" width="100%" />
+      </a>
+      <br /><strong><a href="https://www.youtube.com/watch?v=eQKDgg7daPw">Full 4K @ 60fps Educational Documentary</a></strong>
+      <br /><sub>Multilingual subtitles (EL, EN, DE, ES, FR, IT, TR, RU, HI, ZH) • Chaptered scientific journey</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=KknlPFrJkDM">
+        <img src="./assets/ai-presentation-video-cover.jpg" alt="4K60 Guided Portal Presentation" width="100%" />
+      </a>
+      <br /><strong><a href="https://www.youtube.com/watch?v=KknlPFrJkDM">4K @ 60fps Full Guided Portal Presentation</a></strong>
+      <br /><sub>Narrated walkthrough of simulators, Python labs, Models Manager &amp; Starlight 1980</sub>
+    </td>
+  </tr>
+</table>
+
+### Open Illustrated PDF Library (EL & EN)
+
+| Publication | English Edition (PDF) | Greek Edition (PDF) |
 | :--- | :--- | :--- |
-| **[Open Portal: Artificial Intelligence, Deep Learning, LLMs & Quantum](https://artificial-intelligence-uop.pages.dev/)** *(Version 14.0)* | 4K 60fps multilingual documentary, AI First-Steps Academy, interactive mathematical visualizations & scientific simulators (from Backpropagation and Self-Attention to 1.42 GHz Radio Astronomy and Quantum Computing), **Models Manager** Computer Vision MLOps studio, Python 3.12+ & PyTorch laboratories, illustrated bilingual monographs, presentations, and primary literature studio. | [Live EN](https://artificial-intelligence-uop.pages.dev/) • [Live EL](https://artificial-intelligence-uop.pages.dev/?lang=el)<br>[4K Video Tour](https://www.youtube.com/watch?v=KknlPFrJkDM) • [GitHub Repo](https://github.com/pefanis27/Artificial-Intelligence)<br>[Zenodo Archive](https://doi.org/10.5281/zenodo.25328616) • [Preprint](https://doi.org/10.5281/zenodo.25224330)<br>[IEEE Code Ocean v2](https://doi.org/10.24433/CO.5177558.v2) • [MERLOT](https://www.merlot.org/merlot/viewMaterial.htm?id=824241702) |
-| **[PAREA: We Speak Together](https://parea-robot.pages.dev/)** *(Ages 2 to 18)* | Bilingual (EL & EN) interactive educational companion and story world uniting illustrations, narration, music, and guided creative activities for children, parents, and educators. | [Live App](https://parea-robot.pages.dev/)<br>[Zenodo Archive](https://doi.org/10.5281/zenodo.24772607)<br>[MERLOT](https://www.merlot.org/merlot/viewMaterial.htm?id=824242182) |
-| **[Virtual Labs Programming](https://virtual-labs-programming.pages.dev/)** | Structured programming, data analysis, and introductory AI laboratories spanning Scratch, JavaScript, Python, HTML & CSS, C, Java, Big Data & pandas, DuckDB & SQL, and scikit-learn, paired with the ORION Learning Companion. | [Live App](https://virtual-labs-programming.pages.dev/)<br>[MERLOT](https://www.merlot.org/merlot/viewMaterial.htm?id=824242180) |
-| **[Arduino Academy / Virtual Labs Robotics](https://virtual-labs-robotics.pages.dev/)** | Electronics, embedded systems, and robotics workbench developed with the UoP Robotics Teams, featuring computational kinematics & PID labs, Arduino UNO R3 (ATmega328P) and Nano ESP32 (ESP32-S3) emulators, and an Arduino board catalogue. | [Live EN](https://virtual-labs-robotics.pages.dev/) • [Live EL](https://virtual-labs-robotics.pages.dev/el.html)<br>[MERLOT](https://www.merlot.org/merlot/viewMaterial.htm?id=824242181) |
+| **Illustrated Academic Monograph** | [Download Monograph (EN)](https://artificial-intelligence-uop.pages.dev/docs/Artificial_Intelligence_EN.pdf) | [Λήψη Μονογραφίας (EL)](https://artificial-intelligence-uop.pages.dev/docs/Artificial_Intelligence_EL.pdf) |
+| **Illustrated Portal Presentation** | [Download Presentation (EN)](https://artificial-intelligence-uop.pages.dev/docs/Presentation_Portal_AI_EN.pdf) | [Λήψη Παρουσίασης (EL)](https://artificial-intelligence-uop.pages.dev/docs/Presentation_Portal_AI_EL.pdf) |
+| **Academic Lecture Slide Deck** | [Download Lecture Slides (EN)](https://artificial-intelligence-uop.pages.dev/docs/Presentation_AI_ML_DL_EN.pdf) | [Λήψη Διαφανειών (EL)](https://artificial-intelligence-uop.pages.dev/docs/Presentation_AI_ML_DL_EL.pdf) |
 
 ---
 
-## Open-Source Python, Local LLM & RAG Applications
+## Companion Open Educational Portals (CC BY-NC-SA 4.0)
 
-| Repository | Description |
-| :--- | :--- |
-| **[Artificial-Intelligence](https://github.com/pefanis27/Artificial-Intelligence)** | Canonical hub, documentation, citation metadata (CITATION.cff), and direct links for **Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum**. |
-| **[Ollama-Cloud-Chat-Studio-v4.0](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0)** | Python chat studio for Ollama Cloud and Direct API models with code generation, code block management, script execution, and a dual-model workflow. |
-| **[LLMs-Training-Studio](https://github.com/pefanis27/LLMs-Training-Studio)** | Integrated desktop GUI studio for managing, fine-tuning, and evaluating Large Language Models specialized in Python code. |
-| **[Ollama-Desktop-RAG-Assistant](https://github.com/pefanis27/Ollama-Desktop-RAG-Assistant)** | Python desktop GUI assistant for local Ollama models with LLM and embedding selection and local Retrieval-Augmented Generation (RAG) collections. |
-| **[LM-Studio-Local-RAG-Trainer](https://github.com/pefanis27/LM-Studio-Local-RAG-Trainer)** | Bilingual (EL & EN) Streamlit application for building local Retrieval-Augmented Generation (RAG) workflows over personal documents using LM Studio. |
-| **[Groq-Chat-Desktop](https://github.com/pefanis27/Groq-Chat-Desktop)** | Modern Python and PySide6 desktop AI chat application for fast interactive communication with the Groq API. |
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://parea-robot.pages.dev/">
+        <img src="./assets/parea-cover.jpg" alt="PAREA: We Speak Together" width="100%" />
+      </a>
+      <br /><strong><a href="https://parea-robot.pages.dev/">PAREA: We Speak Together</a></strong>
+      <br /><sub>Bilingual (EL &amp; EN) interactive educational companion &amp; story world for ages 2 to 18 with illustrations, narration, and music.</sub>
+      <br /><br />
+      <a href="https://parea-robot.pages.dev/">Live App</a> • <a href="https://doi.org/10.5281/zenodo.24772607">Zenodo</a> • <a href="https://www.merlot.org/merlot/viewMaterial.htm?id=824242182">MERLOT</a> • <a href="https://www.researchgate.net/publication/419234251">PDF</a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://virtual-labs-programming.pages.dev/">
+        <img src="./assets/prog-cover.png" alt="Virtual Labs Programming" width="100%" />
+      </a>
+      <br /><strong><a href="https://virtual-labs-programming.pages.dev/">Virtual Labs Programming</a></strong>
+      <br /><sub>Interactive laboratories spanning Scratch, JavaScript, Python, HTML &amp; CSS, C, Java, pandas, DuckDB SQL, and scikit-learn with ORION.</sub>
+      <br /><br />
+      <a href="https://virtual-labs-programming.pages.dev/">Live App</a> • <a href="https://www.merlot.org/merlot/viewMaterial.htm?id=824242180">MERLOT</a> • <a href="https://www.researchgate.net/publication/419234252">Showcase PDF</a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://virtual-labs-robotics.pages.dev/">
+        <img src="./assets/robo-cover.png" alt="Arduino Academy / Virtual Labs Robotics" width="100%" />
+      </a>
+      <br /><strong><a href="https://virtual-labs-robotics.pages.dev/">Arduino Academy (Robotics)</a></strong>
+      <br /><sub>Electronics, embedded systems &amp; robotics workbench with UoP Robotics Teams: kinematics, PID, Arduino UNO R3 &amp; ESP32 emulators.</sub>
+      <br /><br />
+      <a href="https://virtual-labs-robotics.pages.dev/">Live EN</a> • <a href="https://virtual-labs-robotics.pages.dev/el.html">EL</a> • <a href="https://www.merlot.org/merlot/viewMaterial.htm?id=824242181">MERLOT</a> • <a href="https://www.researchgate.net/publication/419267354">Showcase PDF</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## AI Engineering & Educational Content Studios
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/pefanis27/Educational_Content_Studio_En">
+        <img src="./assets/edu-content-studio-cover.jpg" alt="AI Educational Content Studio Ver 2.0" width="100%" />
+      </a>
+      <br /><strong><a href="https://github.com/pefanis27/Educational_Content_Studio_En">AI Educational Content Studio (Ver 2.0)</a></strong>
+      <br /><sub>Scientific assistant for official Ollama Cloud models featuring deep thinking streams, dual-model ensemble workflows, LaTeX &amp; molecular rendering, native vision analysis, and PDF / DOCX scientific exports.</sub>
+      <br /><br />
+      <a href="https://github.com/pefanis27/Educational_Content_Studio_En">Showcase &amp; PDFs</a> • <a href="https://github.com/pefanis27/Educational_Content_Studio_En/blob/main/docs/User_Manual_AI_Educational_Content_Studio_En_Ver_2_0.pdf">User Manual PDF</a> • <a href="https://payhip.com/ApplicationsProjectsAIwithLargeLanguageModelsLLMs">Payhip Store</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/pefanis27/Create_LLMs_Studio">
+        <img src="./assets/create-llms-studio-cover.jpg" alt="Create LLMs Studio from Scratch" width="100%" />
+      </a>
+      <br /><strong><a href="https://github.com/pefanis27/Create_LLMs_Studio">Create LLMs Studio from Scratch</a></strong>
+      <br /><sub>End-to-end Windows LLM engineering workbench for ByteLevel BPE tokenization, LlamaForCausalLM pretraining (Muon + AdamW, CUDA BF16 on RTX 3060 12 GB), reasoning SFT &amp; distillation, MMLU/GSM8K/ARC benchmarks, and GGUF export to Ollama &amp; LM Studio.</sub>
+      <br /><br />
+      <a href="https://github.com/pefanis27/Create_LLMs_Studio">Architecture Showcase</a> • <a href="https://github.com/pefanis27/LLMs-Training-Studio">LLMs Training Studio</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Open-Source Python, Local LLM & RAG Desktop Applications
+
+| Repository | Visual / Documentation | Overview |
+| :--- | :--- | :--- |
+| **[Artificial-Intelligence](https://github.com/pefanis27/Artificial-Intelligence)** | [Hero Preview](https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/hero-open-portal-ai.jpg) • [Citation (CITATION.cff)](https://github.com/pefanis27/Artificial-Intelligence/blob/main/CITATION.cff) | Canonical repository hub, 4K video links, open PDF library, and citation metadata for **Open Portal: Artificial Intelligence**. |
+| **[Ollama-Cloud-Chat-Studio-v4.0](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0)** | [Screenshot](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0/blob/main/unnamed.png) • [Presentation PDF](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0/blob/main/Presentation_Ollama_Cloud_Chat_Studio_v3.pdf) | Python chat studio for Ollama Cloud & Direct API models with code generation, code block tools, script execution, and a dual-model workflow. |
+| **[LLMs-Training-Studio](https://github.com/pefanis27/LLMs-Training-Studio)** | [Screenshot](https://github.com/pefanis27/LLMs-Training-Studio/blob/main/unnamed.png) • [Guide PDF](https://github.com/pefanis27/LLMs-Training-Studio/blob/main/Unified_LLM_Training_Studio.pdf) | Integrated desktop GUI studio for managing, fine-tuning, and evaluating Large Language Models specialized in Python programming. |
+| **[Ollama-Desktop-RAG-Assistant](https://github.com/pefanis27/Ollama-Desktop-RAG-Assistant)** | [Python Source & Guide](https://github.com/pefanis27/Ollama-Desktop-RAG-Assistant) | Python desktop GUI assistant for local Ollama models with LLM and embedding selection and local Retrieval-Augmented Generation (RAG) collections. |
+| **[LM-Studio-Local-RAG-Trainer](https://github.com/pefanis27/LM-Studio-Local-RAG-Trainer)** | [EN & EL Python Sources](https://github.com/pefanis27/LM-Studio-Local-RAG-Trainer) | Bilingual (EL & EN) Streamlit application for building local Retrieval-Augmented Generation (RAG) workflows over personal documents using LM Studio. |
+| **[Groq-Chat-Desktop](https://github.com/pefanis27/Groq-Chat-Desktop)** | [Python / PySide6 Source](https://github.com/pefanis27/Groq-Chat-Desktop) | Modern desktop AI chat application built with Python and PySide6 for fast interactive communication with the Groq API. |
 
 ---
 
