@@ -8,6 +8,7 @@
   <a href="https://scholar.google.com/citations?user=3o9bhS0AAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://www.researchgate.net/profile/Evangelos-Pefanis-2"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
   <a href="https://www.linkedin.com/in/evangelos-pefanis/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Open_Portal_AI_Space-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
   <a href="https://www.youtube.com/@Creating.Software.Projects"><img src="https://img.shields.io/badge/YouTube-4K_Presentations-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
@@ -28,6 +29,7 @@
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Launch_Open_Portal_(EN)-Live_App-0284C7?style=for-the-badge" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Άνοιγμα_Portal_(EL)-Ελληνικά-0F766E?style=for-the-badge" alt="Open Portal EL" /></a>
+    <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI"><img src="https://img.shields.io/badge/Hugging_Face-Live_Space-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Space" /></a>
     <a href="https://github.com/pefanis27/Artificial-Intelligence"><img src="https://img.shields.io/badge/GitHub_Hub-Artificial_Intelligence-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" /></a>
   </p>
   <p>
