@@ -114,25 +114,34 @@ Uniting the **AI First-Steps Academy** ("From Zero to Light"), interactive mathe
 
 ---
 
-## AI Engineering & Educational Content Studios
+## AI Engineering, Computer Vision MLOps & Educational Studios
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/pefanis27/Models_Manager_Pro_R14_73_Python">
+        <img src="./assets/models-manager-pro-cover.jpg" alt="Models Manager Pro v7.0 R14.73" width="100%" />
+      </a>
+      <br /><strong><a href="https://github.com/pefanis27/Models_Manager_Pro_R14_73_Python">Models Manager Pro (v7.0 R14.73)</a></strong>
+      <br /><sub>Desktop Computer Vision MLOps &amp; robotics AI workbench (YOLO, CNN, SAM 3.1, CUDA, TensorRT 11.3, ModelOpt INT8 &amp; OAK-D Lite) built with UoP Robotics Teams.</sub>
+      <br /><br />
+      <a href="https://github.com/pefanis27/Models_Manager_Pro_R14_73_Python">Showcase Hub</a> • <a href="https://artificial-intelligence-uop.pages.dev/">Open Portal AI</a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
       <a href="https://github.com/pefanis27/Educational_Content_Studio_En">
         <img src="./assets/edu-content-studio-cover.jpg" alt="AI Educational Content Studio Ver 2.0" width="100%" />
       </a>
       <br /><strong><a href="https://github.com/pefanis27/Educational_Content_Studio_En">AI Educational Content Studio (Ver 2.0)</a></strong>
-      <br /><sub>Scientific assistant for official Ollama Cloud models featuring deep thinking streams, dual-model ensemble workflows, LaTeX &amp; molecular rendering, native vision analysis, and PDF / DOCX scientific exports.</sub>
+      <br /><sub>Scientific assistant for official Ollama Cloud models featuring deep thinking streams, dual-model ensembles, LaTeX &amp; molecular rendering, vision, and PDF / DOCX exports.</sub>
       <br /><br />
-      <a href="https://github.com/pefanis27/Educational_Content_Studio_En">Showcase &amp; PDFs</a> • <a href="https://github.com/pefanis27/Educational_Content_Studio_En/blob/main/docs/AI_Educational_Content_Studio_En_Ver_2_0.pdf">Overview PDF</a> • <a href="https://github.com/pefanis27/Educational_Content_Studio_En/blob/main/docs/User_Manual_AI_Educational_Content_Studio_En_Ver_2_0.pdf">User Manual PDF</a>
+      <a href="https://github.com/pefanis27/Educational_Content_Studio_En">Showcase</a> • <a href="https://github.com/pefanis27/Educational_Content_Studio_En/blob/main/docs/AI_Educational_Content_Studio_En_Ver_2_0.pdf">Overview PDF</a> • <a href="https://github.com/pefanis27/Educational_Content_Studio_En/blob/main/docs/User_Manual_AI_Educational_Content_Studio_En_Ver_2_0.pdf">Manual PDF</a>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="33.3%" align="center" valign="top">
       <a href="https://github.com/pefanis27/Create_LLMs_Studio">
         <img src="./assets/create-llms-studio-cover.jpg" alt="Create LLMs Studio from Scratch" width="100%" />
       </a>
       <br /><strong><a href="https://github.com/pefanis27/Create_LLMs_Studio">Create LLMs Studio from Scratch</a></strong>
-      <br /><sub>End-to-end Windows LLM engineering workbench for ByteLevel BPE tokenization, LlamaForCausalLM pretraining (Muon + AdamW, CUDA BF16 on RTX 3060 12 GB), reasoning SFT &amp; distillation, MMLU/GSM8K/ARC benchmarks, and GGUF export to Ollama &amp; LM Studio.</sub>
+      <br /><sub>End-to-end Windows LLM engineering workbench for ByteLevel BPE, LlamaForCausalLM pretraining (Muon + AdamW, RTX 3060 12 GB), reasoning SFT, benchmarks, and GGUF export.</sub>
       <br /><br />
       <a href="https://github.com/pefanis27/Create_LLMs_Studio">Architecture Showcase</a> • <a href="https://github.com/pefanis27/LLMs-Training-Studio">LLMs Training Studio</a>
     </td>
