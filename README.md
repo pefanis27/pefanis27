@@ -25,7 +25,7 @@
 ## Flagship Initiative: Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum
 
 <div align="center">
-  <p><strong>Bilingual (English &amp; Greek) Open Educational Ecosystem • Version 14.0 • Free &amp; Open Access (CC BY-NC-SA 4.0)</strong></p>
+  <p><strong>Bilingual (English &amp; Greek) Open Educational Ecosystem • Version 14.0 • All Rights Reserved • Free Online Educational Viewing Only</strong></p>
   <p>
     <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Launch_Open_Portal_(EN)-Live_App-0284C7?style=for-the-badge" alt="Open Portal EN" /></a>
     <a href="https://artificial-intelligence-uop.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Άνοιγμα_Portal_(EL)-Ελληνικά-0F766E?style=for-the-badge" alt="Open Portal EL" /></a>
@@ -154,7 +154,7 @@ Uniting the **AI First-Steps Academy** ("From Zero to Light"), interactive mathe
 
 | Repository | Visual / Documentation | Overview |
 | :--- | :--- | :--- |
-| **[Artificial-Intelligence](https://github.com/pefanis27/Artificial-Intelligence)** | [Hero Preview](https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/hero-open-portal-ai.jpg) • [Citation (CITATION.cff)](https://github.com/pefanis27/Artificial-Intelligence/blob/main/CITATION.cff) | Canonical repository hub, 4K video links, open publications library, and citation metadata for **Open Portal: Artificial Intelligence**. |
+| **[Artificial-Intelligence](https://github.com/pefanis27/Artificial-Intelligence)** | [Hero Preview](https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/hero-open-portal-ai.jpg) • [Citation (CITATION.cff)](https://github.com/pefanis27/Artificial-Intelligence/blob/main/CITATION.cff) | Canonical repository hub, 4K video links, open online library, and citation metadata for **Open Portal: Artificial Intelligence**. |
 | **[Ollama-Cloud-Chat-Studio-v4.0](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0)** | [Screenshot](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0/blob/main/unnamed.png) • [Presentation PDF](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0/blob/main/Presentation_Ollama_Cloud_Chat_Studio_v3.pdf) | Python chat studio for Ollama Cloud & Direct API models with code generation, code block tools, script execution, and a dual-model workflow. |
 | **[LLMs-Training-Studio](https://github.com/pefanis27/LLMs-Training-Studio)** | [Screenshot](https://github.com/pefanis27/LLMs-Training-Studio/blob/main/unnamed.png) • [Guide PDF](https://github.com/pefanis27/LLMs-Training-Studio/blob/main/Unified_LLM_Training_Studio.pdf) | Integrated desktop GUI studio for managing, fine-tuning, and evaluating Large Language Models specialized in Python programming. |
 | **[Ollama-Desktop-RAG-Assistant](https://github.com/pefanis27/Ollama-Desktop-RAG-Assistant)** | [Python Source & Guide](https://github.com/pefanis27/Ollama-Desktop-RAG-Assistant) | Python desktop GUI assistant for local Ollama models with LLM and embedding selection and local Retrieval-Augmented Generation (RAG) collections. |
