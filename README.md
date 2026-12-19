@@ -68,13 +68,13 @@ Uniting the **AI First-Steps Academy** ("From Zero to Light"), interactive mathe
   </tr>
 </table>
 
-### Open Illustrated PDF Library (EL & EN)
+### Open Illustrated Publications (Read Online in Portal: EL & EN)
 
-| Publication | English Edition (PDF) | Greek Edition (PDF) |
+| Publication | English Edition (Online) | Greek Edition (Online) |
 | :--- | :--- | :--- |
-| **Illustrated Academic Monograph** | [Download Monograph (EN)](https://artificial-intelligence-uop.pages.dev/docs/Artificial_Intelligence_EN.pdf) | [Λήψη Μονογραφίας (EL)](https://artificial-intelligence-uop.pages.dev/docs/Artificial_Intelligence_EL.pdf) |
-| **Illustrated Portal Presentation** | [Download Presentation (EN)](https://artificial-intelligence-uop.pages.dev/docs/Presentation_Portal_AI_EN.pdf) | [Λήψη Παρουσίασης (EL)](https://artificial-intelligence-uop.pages.dev/docs/Presentation_Portal_AI_EL.pdf) |
-| **Academic Lecture Slide Deck** | [Download Lecture Slides (EN)](https://artificial-intelligence-uop.pages.dev/docs/Presentation_AI_ML_DL_EN.pdf) | [Λήψη Διαφανειών (EL)](https://artificial-intelligence-uop.pages.dev/docs/Presentation_AI_ML_DL_EL.pdf) |
+| **Illustrated Academic Monograph** | [Read Monograph Online (EN)](https://artificial-intelligence-uop.pages.dev/) | [Ανάγνωση Μονογραφίας Online (EL)](https://artificial-intelligence-uop.pages.dev/?lang=el) |
+| **Illustrated Portal Presentation** | [Read Presentation Online (EN)](https://artificial-intelligence-uop.pages.dev/) | [Ανάγνωση Παρουσίασης Online (EL)](https://artificial-intelligence-uop.pages.dev/?lang=el) |
+| **Academic Lecture Slide Deck** | [View Lecture Slides Online (EN)](https://artificial-intelligence-uop.pages.dev/) | [Προβολή Διαφανειών Online (EL)](https://artificial-intelligence-uop.pages.dev/?lang=el) |
 
 ---
 
@@ -154,7 +154,7 @@ Uniting the **AI First-Steps Academy** ("From Zero to Light"), interactive mathe
 
 | Repository | Visual / Documentation | Overview |
 | :--- | :--- | :--- |
-| **[Artificial-Intelligence](https://github.com/pefanis27/Artificial-Intelligence)** | [Hero Preview](https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/hero-open-portal-ai.jpg) • [Citation (CITATION.cff)](https://github.com/pefanis27/Artificial-Intelligence/blob/main/CITATION.cff) | Canonical repository hub, 4K video links, open PDF library, and citation metadata for **Open Portal: Artificial Intelligence**. |
+| **[Artificial-Intelligence](https://github.com/pefanis27/Artificial-Intelligence)** | [Hero Preview](https://github.com/pefanis27/Artificial-Intelligence/blob/main/assets/hero-open-portal-ai.jpg) • [Citation (CITATION.cff)](https://github.com/pefanis27/Artificial-Intelligence/blob/main/CITATION.cff) | Canonical repository hub, 4K video links, open publications library, and citation metadata for **Open Portal: Artificial Intelligence**. |
 | **[Ollama-Cloud-Chat-Studio-v4.0](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0)** | [Screenshot](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0/blob/main/unnamed.png) • [Presentation PDF](https://github.com/pefanis27/Ollama-Cloud-Chat-Studio-v4.0/blob/main/Presentation_Ollama_Cloud_Chat_Studio_v3.pdf) | Python chat studio for Ollama Cloud & Direct API models with code generation, code block tools, script execution, and a dual-model workflow. |
 | **[LLMs-Training-Studio](https://github.com/pefanis27/LLMs-Training-Studio)** | [Screenshot](https://github.com/pefanis27/LLMs-Training-Studio/blob/main/unnamed.png) • [Guide PDF](https://github.com/pefanis27/LLMs-Training-Studio/blob/main/Unified_LLM_Training_Studio.pdf) | Integrated desktop GUI studio for managing, fine-tuning, and evaluating Large Language Models specialized in Python programming. |
 | **[Ollama-Desktop-RAG-Assistant](https://github.com/pefanis27/Ollama-Desktop-RAG-Assistant)** | [Python Source & Guide](https://github.com/pefanis27/Ollama-Desktop-RAG-Assistant) | Python desktop GUI assistant for local Ollama models with LLM and embedding selection and local Retrieval-Augmented Generation (RAG) collections. |
