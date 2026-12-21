@@ -22,6 +22,20 @@
 
 ---
 
+## Flagship Desktop Software: Artificial Intelligence Desktop Pro (Version 2.0, EL & EN)
+
+<div align="center">
+<p><strong>Bilingual (English &amp; Greek) Commercial Scientific &amp; Educational Desktop Suite, Version 2.0, Under Active Development, Commercial EULA (All Rights Reserved)</strong></p>
+<p><a href="https://ai-desktop-pro.pages.dev/"><img src="https://img.shields.io/badge/Official_Website_(EN)-ai--desktop--pro.pages.dev-0F172A?style=for-the-badge" alt="AI Desktop Pro EN" /></a> <a href="https://ai-desktop-pro.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Official_Website_(EL)-ai--desktop--pro.pages.dev-1E3A8A?style=for-the-badge" alt="AI Desktop Pro EL" /></a> <a href="https://doi.org/10.5281/zenodo.25408566"><img src="https://img.shields.io/badge/Zenodo_Concept_DOI-10.5281%2Fzenodo.25408566-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo Concept DOI" /></a> <a href="https://doi.org/10.5281/zenodo.25408567"><img src="https://img.shields.io/badge/Version_2.0_DOI-10.5281%2Fzenodo.25408567-0284C7?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo Version 2.0 DOI" /></a></p>
+<a href="https://ai-desktop-pro.pages.dev/"><img src="https://ai-desktop-pro.pages.dev/assets/img/og-cover.jpg" alt="Artificial Intelligence Desktop Pro (Version 2.0, EL and EN)" width="100%" /></a>
+</div>
+
+<br />
+
+Independent commercial scientific and educational desktop software suite created exclusively by **Evangelos V. Pefanis** (Copyright 2026 Evangelos V. Pefanis, Commercial EULA, All Rights Reserved), under active development and continuously expanding. It unites interactive 3D mathematics, Multimodal VLMs, World Models, Causal GNNs, Biomedical AI, Earth Observation PINNs, Edge AI and Spiking LIF, Robotics 2-DOF and 6G OFDM, Federated Learning and Differential Privacy, Trustworthy AI and EU AI Act audits, local Python 3.12+ and GPU laboratories, Models Manager Computer Vision MLOps, 1.42 GHz Radio Astronomy spectrograms, 3D Quantum Bloch Sphere circuits, Master 300 DPI bilingual monographs, editable PowerPoint lecture decks, original 76 BPM symphonic score, and modular 1080p offline lesson videos.
+
+---
+
 ## Flagship Initiative: Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum
 
 <div align="center">
@@ -177,5 +191,5 @@ Uniting the **AI First-Steps Academy** ("From Zero to Light"), interactive mathe
   <img src="https://img.shields.io/badge/C_Language-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/DuckDB_%26_SQL-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/License-CC_BY_NC_SA_4.0-475569?style=flat-square" alt="CC BY-NC-SA 4.0" />
+  <img src="https://img.shields.io/badge/AI_Desktop_Pro_%26_Open_Portal_AI-All_Rights_Reserved-1E293B?style=flat-square" alt="AI Desktop Pro and Open Portal AI All Rights Reserved" />
 </p>
