@@ -1,4 +1,4 @@
-[![Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing Official Microsoft Store Edition (Windows 10 and 11, ID: 9N9HP8H36KK4)](https://github.com/user-attachments/assets/4a0e224a-861b-4eb5-b594-2c3fb210b4b2)](https://apps.microsoft.com/detail/9N9HP8H36KK4?launch=true&mode=full)
+[![Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing Official Microsoft Store Edition (Windows 10 and 11, ID: 9N9HP8H36KK4)](./assets/hero-open-portal-ai.jpg)](https://apps.microsoft.com/detail/9N9HP8H36KK4?launch=true&mode=full)
 
 ### Evangelos V. Pefanis
 
