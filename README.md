@@ -1,18 +1,18 @@
-[![Open Portal: Artificial Intelligence Official Microsoft Store Edition (Windows 10 and 11, ID: 9N9HP8H36KK4)](https://github.com/user-attachments/assets/4a0e224a-861b-4eb5-b594-2c3fb210b4b2)](https://apps.microsoft.com/detail/9N9HP8H36KK4?launch=true&mode=full)
+[![Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing Official Microsoft Store Edition (Windows 10 and 11, ID: 9N9HP8H36KK4)](https://github.com/user-attachments/assets/4a0e224a-861b-4eb5-b594-2c3fb210b4b2)](https://apps.microsoft.com/detail/9N9HP8H36KK4?launch=true&mode=full)
 
 ### Evangelos V. Pefanis
 
 **Laboratory Teaching Staff, Department of Electrical and Computer Engineering, University of the Peloponnese, Patras, Greece**
 
-Creator and Curator of **Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum (v14.0)**, a free bilingual (**EL & EN**) educational desktop application on the **Microsoft Store** for Windows 10 and 11.
+Creator and Curator of **Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing (v16.0)**, a free bilingual (**EL & EN**) educational desktop application on the **Microsoft Store** for Windows 10 and 11.
 
 ## Featured Microsoft Store Application
 
 - **Open directly in the Microsoft Store App (Windows 10 and 11):** https://apps.microsoft.com/detail/9N9HP8H36KK4?launch=true&mode=full
 - **Microsoft Store Official Web Page (ID: 9N9HP8H36KK4):** https://apps.microsoft.com/detail/9N9HP8H36KK4
 - **Install via Microsoft Windows Package Manager (`winget`):** `winget install 9N9HP8H36KK4`
-- **Full 4K @ 60fps Presentation (YouTube):** https://www.youtube.com/watch?v=KknlPFrJkDM
-- **4K @ 60fps Documentary (YouTube):** https://www.youtube.com/watch?v=eQKDgg7daPw
+- **Full 4K @ 60fps Presentation (YouTube):** https://www.youtube.com/watch?v=9aKPD0lhfQc
+- **4K @ 60fps Documentary (YouTube):** https://www.youtube.com/watch?v=aMPMPASiQ_4
 - **Official Website:** https://artificial-intelligence-uop.pages.dev/
 - **GitHub Pages Showcase:** https://pefanis27.github.io/Artificial-Intelligence/
 - **GitHub Repository and Discussions:** https://github.com/pefanis27/Artificial-Intelligence
