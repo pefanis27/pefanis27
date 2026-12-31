@@ -123,6 +123,92 @@
 </p>
 
 <p align="center">
+  <img src="./assets/sec-pro-v3-workstation.svg" alt="Artificial Intelligence Desktop Pro (Version 3, Under Development), Studios &amp; 4K Presentation" width="100%" />
+</p>
+
+<div align="center">
+  <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro">
+    <img src="./assets/pro-v3-hero-cta.svg" alt="Artificial Intelligence Desktop Pro, Version 3 (Under Development), Commercial Bilingual EL &amp; EN Scientific Environment" width="100%" />
+  </a>
+  <p>
+    <a href="https://ai-desktop-pro.pages.dev/"><img src="https://img.shields.io/badge/Pro_3_Website_(EN)-ai--desktop--pro.pages.dev-00b4d8?style=for-the-badge&labelColor=061534" alt="Desktop Pro Version 3 Website EN" /></a>
+    <a href="https://ai-desktop-pro.pages.dev/?lang=el"><img src="https://img.shields.io/badge/Ιστοσελίδα_Pro_3_(EL)-Ελληνικά-10b981?style=for-the-badge&labelColor=061534" alt="Desktop Pro Version 3 Website EL" /></a>
+    <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro"><img src="https://img.shields.io/badge/GitHub-Pro_Version_3_Showcase-6366f1?style=for-the-badge&labelColor=061534&logo=github&logoColor=ffffff" alt="GitHub Repository Desktop Pro Version 3" /></a>
+  </p>
+  <p>
+    <a href="https://pefanis27.github.io/Artificial-Intelligence-Desktop-Pro/"><img src="https://img.shields.io/badge/GitHub_Pages-Pro_3_Showcase-8b5cf6?style=flat-square&labelColor=061534" alt="GitHub Pages Desktop Pro Version 3" /></a>
+    <a href="https://www.youtube.com/watch?v=OPjonaiCTcI"><img src="https://img.shields.io/badge/YouTube_4K60-Pro_3_Presentation_(36_Ch)-dc2626?style=flat-square&labelColor=061534&logo=youtube&logoColor=ffffff" alt="Full 4K @ 60fps Presentation Desktop Pro Version 3" /></a>
+    <a href="https://huggingface.co/spaces/pefanis27/Artificial-Intelligence-Desktop-Pro"><img src="https://img.shields.io/badge/Hugging_Face-Desktop_Pro_3-f59e0b?style=flat-square&labelColor=061534" alt="Hugging Face Space Desktop Pro Version 3" /></a>
+    <a href="https://doi.org/10.5281/zenodo.25408566"><img src="https://img.shields.io/badge/Zenodo_Concept-10.5281%2Fzenodo.25408566-0284c7?style=flat-square&labelColor=061534" alt="Zenodo Concept DOI Desktop Pro" /></a>
+    <a href="https://doi.org/10.5281/zenodo.25408567"><img src="https://img.shields.io/badge/Zenodo_Pro_3-10.5281%2Fzenodo.25408567-0ea5e9?style=flat-square&labelColor=061534" alt="Zenodo Version 3 DOI Desktop Pro" /></a>
+  </p>
+</div>
+
+<p align="center">
+  <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro">
+    <img src="./assets/pro-v3-flagship-card.jpg" alt="Artificial Intelligence Desktop Pro (Version 3, Under Development), Commercial Bilingual EL &amp; EN Scientific Environment" width="100%" />
+  </a>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro">
+        <img src="./assets/pro-v3-geometry-theater.jpg" alt="3D Geometric Learning Theater and Multi-Head Self-Attention, Desktop Pro Version 3" width="100%" />
+      </a>
+      <br /><strong>3D Geometric Learning Theater &amp; Multi-Head Self-Attention</strong>
+      <br /><sub>Real 3D MLP + AdamW manifold unfolding, attention arcs &amp; 300 DPI Experiment Cards</sub>
+      <br /><sub>Γεωμετρικό Θέατρο 3D, τόξα Self-Attention &amp; Κάρτες Πειραμάτων 300 DPI</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro">
+        <img src="./assets/pro-v3-explorable-monograph.jpg" alt="Explorable 50/50 Master 300 DPI Monographs, Desktop Pro Version 3" width="100%" />
+      </a>
+      <br /><strong>Explorable 50/50 Master 300 DPI Monographs &amp; 8 Missions</strong>
+      <br /><sub>Split-view interactive theorems synchronized with Master 300 DPI monographs (EL &amp; EN)</sub>
+      <br /><sub>Διπλή προβολή 50/50 μονογραφιών Master 300 DPI &amp; 8 Καθοδηγούμενες Αποστολές</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro">
+        <img src="./assets/pro-v3-frontier-biomed.jpg" alt="Frontier AI Simulators: Biomedical MRI Grad-CAM, AlphaFold 3, PINNs and 6G, Desktop Pro Version 3" width="100%" />
+      </a>
+      <br /><strong>27 Modules &amp; Frontier AI Simulators (Biomedical, PINNs &amp; 6G)</strong>
+      <br /><sub>CLIP, World Models, Causal GNNs, MRI Grad-CAM, AlphaFold 3, Earth PINNs, Robotics &amp; 6G</sub>
+      <br /><sub>27 ενότητες ΤΝ Αιχμής, Βιοϊατρική, AlphaFold 3, Earth PINNs, Ρομποτική 2-DOF &amp; 6G OFDM</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro">
+        <img src="./assets/pro-v3-python-gpu.jpg" alt="Built-In Python 3.12+ GPU Studio and Local 4K @ 60fps Video Library, Desktop Pro Version 3" width="100%" />
+      </a>
+      <br /><strong>Built-In Python 3.12+ GPU Studio &amp; Two-Mode 4K @ 60fps Library</strong>
+      <br /><sub>Local PyTorch 2 &amp; Keras 3 CUDA/DirectML execution, Jupyter export &amp; 10-language 4K60 videos</sub>
+      <br /><sub>Τοπική εκτέλεση Python 3.12+ GPU, εξαγωγή Jupyter (.ipynb) &amp; βιβλιοθήκη βίντεο 4K60</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=OPjonaiCTcI">
+        <img src="./assets/pro-v3-youtube-en.jpg" alt="Full 4K @ 60fps Presentation of Artificial Intelligence Desktop Pro Version 3 (English)" width="100%" />
+      </a>
+      <br /><strong><a href="https://www.youtube.com/watch?v=OPjonaiCTcI">Desktop Pro Version 3: Full 4K @ 60fps Presentation (EN)</a></strong>
+      <br /><sub>36 indexed chapters spanning all 27 modules, 3D studios &amp; live Python GPU execution</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://www.youtube.com/watch?v=OPjonaiCTcI">
+        <img src="./assets/pro-v3-youtube-el.jpg" alt="Πλήρης Παρουσίαση 4K @ 60fps του Artificial Intelligence Desktop Pro Έκδοση 3 (Ελληνικά)" width="100%" />
+      </a>
+      <br /><strong><a href="https://www.youtube.com/watch?v=OPjonaiCTcI">Desktop Pro Έκδοση 3: Πλήρης Παρουσίαση 4K @ 60fps (EL)</a></strong>
+      <br /><sub>36 χρονισμένα κεφάλαια με ελληνικούς και αγγλικούς υποτίτλους &amp; ζωντανά στούντιο</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
   <img src="./assets/sec-v17-academic.svg" alt="Evangelos V. Pefanis, Academic Research and Official Profiles" width="100%" />
 </p>
 
@@ -130,7 +216,7 @@
 
 **Laboratory Teaching Staff, Department of Electrical and Computer Engineering, University of the Peloponnese, Patras, Greece**
 
-Creator and Curator of **Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing (Version 17)**, a free bilingual (**EL & EN**) educational desktop workstation on the **Microsoft Store** (`9N9HP8H36KK4`) for Windows 10 and Windows 11.
+Creator and Curator of **Artificial Intelligence (AI), Deep Learning, LLMs & Quantum Computing (Version 17)**, a free bilingual (**EL & EN**) educational desktop workstation on the **Microsoft Store** (`9N9HP8H36KK4`) for Windows 10 and Windows 11, and **Artificial Intelligence Desktop Pro (Version 3, Under Development)**, an expanded commercial bilingual Windows environment featuring 27 modules, 3D Geometric Learning Theater, Explorable 50/50 Master 300 DPI monographs, local Python 3.12+ GPU studios, and a two-mode 4K @ 60fps video library.
 
 #### Academic Research, Teaching & Focus Areas
 
@@ -154,6 +240,10 @@ Creator and Curator of **Artificial Intelligence (AI), Deep Learning, LLMs & Qua
         <li><strong>Hugging Face Space:</strong> <a href="https://huggingface.co/spaces/pefanis27/Open-Portal-AI">pefanis27/Open-Portal-AI</a></li>
         <li><strong>YouTube Documentary (4K60):</strong> <a href="https://www.youtube.com/watch?v=aMPMPASiQ_4">youtube.com/watch?v=aMPMPASiQ_4</a></li>
         <li><strong>YouTube Presentation (4K60):</strong> <a href="https://www.youtube.com/watch?v=pTfVMdO3kFs">youtube.com/watch?v=pTfVMdO3kFs</a></li>
+        <li><strong>Desktop Pro Version 3 Website:</strong> <a href="https://ai-desktop-pro.pages.dev/">ai-desktop-pro.pages.dev</a> (<a href="https://ai-desktop-pro.pages.dev/?lang=el">EL</a>)</li>
+        <li><strong>Desktop Pro Version 3 GitHub &amp; Pages:</strong> <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro">Repository</a>, <a href="https://pefanis27.github.io/Artificial-Intelligence-Desktop-Pro/">GitHub Pages</a></li>
+        <li><strong>Desktop Pro Version 3 Hugging Face:</strong> <a href="https://huggingface.co/spaces/pefanis27/Artificial-Intelligence-Desktop-Pro">pefanis27/Artificial-Intelligence-Desktop-Pro</a></li>
+        <li><strong>Desktop Pro Version 3 YouTube (4K60):</strong> <a href="https://www.youtube.com/watch?v=OPjonaiCTcI">youtube.com/watch?v=OPjonaiCTcI</a></li>
         <li><strong>YouTube Channel:</strong> <a href="https://www.youtube.com/@Creating.Software.Projects">@Creating.Software.Projects</a></li>
       </ul>
     </td>
@@ -164,6 +254,7 @@ Creator and Curator of **Artificial Intelligence (AI), Deep Learning, LLMs & Qua
         <li><strong>ORCID:</strong> <a href="https://orcid.org/0009-0001-9983-0156">0009-0001-9983-0156</a></li>
         <li><strong>Google Scholar:</strong> <a href="https://scholar.google.com/citations?user=3o9bhS0AAAAJ">Citations Profile</a></li>
         <li><strong>Zenodo Archival Record:</strong> <a href="https://doi.org/10.5281/zenodo.25328616">10.5281/zenodo.25328616</a></li>
+        <li><strong>Zenodo Desktop Pro (Concept &amp; V3):</strong> <a href="https://doi.org/10.5281/zenodo.25408566">25408566</a>, <a href="https://doi.org/10.5281/zenodo.25408567">25408567</a></li>
         <li><strong>Scientific Preprint:</strong> <a href="https://doi.org/10.5281/zenodo.25224330">10.5281/zenodo.25224330</a></li>
         <li><strong>IEEE Code Ocean (v2):</strong> <a href="https://doi.org/10.24433/CO.5177558.v2">10.24433/CO.5177558.v2</a></li>
         <li><strong>MERLOT Catalog:</strong> <a href="https://www.merlot.org/merlot/viewMaterial.htm?id=824241702">ID 824241702</a></li>

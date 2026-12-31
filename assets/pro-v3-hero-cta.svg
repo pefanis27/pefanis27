@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 144" width="880" height="144" role="img" aria-label="Artificial Intelligence Desktop Pro, Version 3 (Under Development), Commercial Bilingual EL &amp; EN Scientific Environment">
+  <defs>
+    <filter id="aurSilkBlur" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="7.5" />
+    </filter>
+    <filter id="starBloom" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.6" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="coreBloom" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="strutGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.4" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <linearGradient id="iconBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ceeff" />
+      <stop offset="26%" stop-color="#54f0b8" />
+      <stop offset="54%" stop-color="#ffe294" />
+      <stop offset="80%" stop-color="#cfa4ff" />
+      <stop offset="100%" stop-color="#3ce8ff" />
+    </linearGradient>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051330" />
+      <stop offset="48%" stop-color="#030b1f" />
+      <stop offset="100%" stop-color="#081a3e" />
+    </linearGradient>
+    <radialGradient id="emblemAura" cx="9.2%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.42" />
+      <stop offset="38%" stop-color="#54f0b8" stop-opacity="0.16" />
+      <stop offset="68%" stop-color="#ffd97d" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="goldAura" cx="82%" cy="32%" r="36%">
+      <stop offset="0%" stop-color="#ffd97d" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#5ce6ff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="violetAura" cx="50%" cy="100%" r="42%">
+      <stop offset="0%" stop-color="#b884ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#b884ff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="auroraCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="25%" stop-color="#28eaff" stop-opacity="0.44" />
+      <stop offset="56%" stop-color="#54f0b8" stop-opacity="0.34" />
+      <stop offset="84%" stop-color="#ffe08c" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ffe08c" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="auroraGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c89cff" stop-opacity="0" />
+      <stop offset="32%" stop-color="#ffd97d" stop-opacity="0.36" />
+      <stop offset="68%" stop-color="#5ce6ff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#5ce6ff" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="iconSquircleBg" cx="50%" cy="50%" r="64%">
+      <stop offset="0%" stop-color="#0d2e5c" />
+      <stop offset="54%" stop-color="#061634" />
+      <stop offset="100%" stop-color="#030a1b" />
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="30%" stop-color="#d6fdff" stop-opacity="0.96" />
+      <stop offset="58%" stop-color="#36ebff" stop-opacity="0.64" />
+      <stop offset="82%" stop-color="#00c8ff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#00c8ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="starCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="26%" stop-color="#b8fbff" stop-opacity="0.95" />
+      <stop offset="56%" stop-color="#1ce4ff" stop-opacity="0.62" />
+      <stop offset="82%" stop-color="#00b8ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00b8ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="starGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="26%" stop-color="#fff0b8" stop-opacity="0.95" />
+      <stop offset="56%" stop-color="#ffc44d" stop-opacity="0.64" />
+      <stop offset="82%" stop-color="#ff9e24" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ff9e24" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="starViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="26%" stop-color="#f0deff" stop-opacity="0.95" />
+      <stop offset="56%" stop-color="#c48cff" stop-opacity="0.64" />
+      <stop offset="82%" stop-color="#9e5cff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#9e5cff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="starEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="26%" stop-color="#c6ffea" stop-opacity="0.95" />
+      <stop offset="56%" stop-color="#44f0ae" stop-opacity="0.64" />
+      <stop offset="82%" stop-color="#18cc88" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#18cc88" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="natFlareGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="24%" stop-color="#fff4ce" stop-opacity="0.86" />
+      <stop offset="58%" stop-color="#ffd574" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#ffd574" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rayH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fff8e0" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="rayV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fff8e0" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="rimBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5ce6ff" stop-opacity="0" />
+      <stop offset="28%" stop-color="#5ce6ff" stop-opacity="0.88" />
+      <stop offset="50%" stop-color="#fff0c0" stop-opacity="1" />
+      <stop offset="72%" stop-color="#54f0b8" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#cfa4ff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="storePillBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2552" />
+      <stop offset="52%" stop-color="#061430" />
+      <stop offset="100%" stop-color="#0b2048" />
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="48%" stop-color="#fff4d2" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="30%" stop-color="#54f0b8" stop-opacity="0.54" />
+      <stop offset="50%" stop-color="#ffefc2" stop-opacity="0.92" />
+      <stop offset="70%" stop-color="#5ce6ff" stop-opacity="0.54" />
+      <stop offset="100%" stop-color="#c89cff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#eaf8ff" />
+      <stop offset="100%" stop-color="#ffefc7" />
+    </linearGradient>
+    <clipPath id="outerClip"><rect x="2" y="2" width="876" height="140" rx="22" /></clipPath>
+    <clipPath id="pillClip"><rect x="592" y="22" width="266" height="100" rx="18" /></clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="144" rx="24" fill="url(#iconBorderGrad)" />
+  <g clip-path="url(#outerClip)">
+    <rect x="2" y="2" width="876" height="140" rx="22" fill="url(#panelBg)" />
+    <rect x="2" y="2" width="876" height="140" fill="url(#emblemAura)" />
+    <rect x="2" y="2" width="876" height="140" fill="url(#goldAura)" />
+    <rect x="2" y="2" width="876" height="140" fill="url(#violetAura)" />
+
+    <path d="M-20 110 C 122 36, 288 120, 466 56 C 620 4, 750 44, 900 84" fill="none" stroke="url(#auroraCyan)" stroke-width="26" stroke-linecap="round" filter="url(#aurSilkBlur)" opacity="0.62" />
+    <path d="M-16 40 C 156 94, 332 18, 516 82 C 670 132, 782 88, 900 50" fill="none" stroke="url(#auroraGold)" stroke-width="20" stroke-linecap="round" filter="url(#aurSilkBlur)" opacity="0.54" />
+    <path d="M-20 110 C 122 36, 288 120, 466 56 C 620 4, 750 44, 900 84" fill="none" stroke="url(#auroraCyan)" stroke-width="0.75" opacity="0.68" />
+    <path d="M-16 40 C 156 94, 332 18, 516 82 C 670 132, 782 88, 900 50" fill="none" stroke="url(#auroraGold)" stroke-width="0.65" opacity="0.58" />
+
+    <rect x="6" y="6" width="868" height="132" rx="19" fill="none" stroke="rgba(255, 232, 174, 0.24)" stroke-width="1" />
+
+    <line x1="340" y1="6" x2="540" y2="6" stroke="url(#rimBeam)" stroke-width="1.35" />
+    <circle cx="440" cy="6" r="6.2" fill="url(#natFlareGold)" opacity="0.88" />
+    <line x1="428" y1="6" x2="452" y2="6" stroke="url(#rayH)" stroke-width="0.7" />
+    <line x1="440" y1="0" x2="440" y2="12" stroke="url(#rayV)" stroke-width="0.6" />
+    <circle cx="440" cy="6" r="1.1" fill="#ffffff" />
+
+    <rect x="-260" y="2" width="320" height="1.8" fill="url(#rimBeam)">
+      <animate attributeName="x" from="-320" to="920" dur="5.8s" repeatCount="indefinite" />
+    </rect>
+
+    <g>
+      <circle cx="156" cy="22" r="0.65" fill="#e6faff" opacity="0.68" />
+      <circle cx="174" cy="126" r="0.48" fill="#ffeab8" opacity="0.48" />
+      <circle cx="212" cy="18" r="0.45" fill="#ffffff" opacity="0.45" />
+      <circle cx="268" cy="128" r="0.62" fill="#ffe29a" opacity="0.58" />
+      <circle cx="318" cy="17" r="0.50" fill="#a8f5ff" opacity="0.52" />
+      <circle cx="378" cy="21" r="0.72" fill="#8fffd8" opacity="0.65" />
+      <circle cx="412" cy="129" r="0.46" fill="#ffffff" opacity="0.42" />
+      <circle cx="496" cy="19" r="0.55" fill="#d8ecff" opacity="0.55" />
+      <circle cx="542" cy="126" r="0.58" fill="#dfc4ff" opacity="0.54" />
+      <circle cx="576" cy="122" r="0.68" fill="#ffe6a8" opacity="0.62" />
+      <g transform="translate(566, 26)">
+        <circle cx="0" cy="0" r="6.8" fill="url(#natFlareGold)" opacity="0.76" />
+        <line x1="-8" y1="0" x2="8" y2="0" stroke="url(#rayH)" stroke-width="0.55" />
+        <line x1="0" y1="-8" x2="0" y2="8" stroke="url(#rayV)" stroke-width="0.55" />
+        <circle cx="0" cy="0" r="0.95" fill="#ffffff" />
+      </g>
+    </g>
+
+    <g transform="translate(76, 72)">
+      <g>
+        <circle cx="0" cy="0" r="56.5" fill="none" stroke="url(#iconBorderGrad)" stroke-width="0.78" opacity="0.58" />
+        <circle cx="0" cy="0" r="52.5" fill="none" stroke="rgba(255, 234, 178, 0.22)" stroke-width="0.55" stroke-dasharray="16 10" />
+        <line x1="0" y1="-58.8" x2="0" y2="-54.2" stroke="#eefaff" stroke-width="0.8" opacity="0.65" />
+        <line x1="0" y1="54.2" x2="0" y2="58.8" stroke="#ffebb2" stroke-width="0.8" opacity="0.65" />
+        <line x1="-58.8" y1="0" x2="-54.2" y2="0" stroke="#a6ffdd" stroke-width="0.8" opacity="0.65" />
+        <line x1="54.2" y1="0" x2="58.8" y2="0" stroke="#a6f4ff" stroke-width="0.8" opacity="0.65" />
+        <circle cx="0" cy="-56.5" r="4.8" fill="url(#starCyan)" /><circle cx="0" cy="-56.5" r="0.95" fill="#ffffff" />
+        <circle cx="48.9" cy="-28.25" r="4.8" fill="url(#starGold)" /><circle cx="48.9" cy="-28.25" r="0.95" fill="#ffffff" />
+        <circle cx="48.9" cy="28.25" r="4.8" fill="url(#starCyan)" /><circle cx="48.9" cy="28.25" r="0.95" fill="#ffffff" />
+        <circle cx="0" cy="56.5" r="4.8" fill="url(#starGold)" /><circle cx="0" cy="56.5" r="0.95" fill="#ffffff" />
+        <circle cx="-48.9" cy="28.25" r="4.8" fill="url(#starViolet)" /><circle cx="-48.9" cy="28.25" r="0.95" fill="#ffffff" />
+        <circle cx="-48.9" cy="-28.25" r="4.8" fill="url(#starEmerald)" /><circle cx="-48.9" cy="-28.25" r="0.95" fill="#ffffff" />
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="46s" repeatCount="indefinite" />
+      </g>
+
+      <g transform="translate(-44, -44)">
+        <rect x="0" y="0" width="88" height="88" rx="21" fill="url(#iconBorderGrad)" />
+        <rect x="2.4" y="2.4" width="83.2" height="83.2" rx="18.8" fill="url(#iconSquircleBg)" />
+        <circle cx="13" cy="16" r="0.65" fill="#e6faff" opacity="0.85" />
+        <circle cx="24" cy="11" r="0.45" fill="#ffffff" opacity="0.58" />
+        <circle cx="74" cy="15" r="0.62" fill="#ffe8b0" opacity="0.80" />
+        <circle cx="15" cy="73" r="0.65" fill="#e5ccff" opacity="0.80" />
+        <circle cx="73" cy="72" r="0.65" fill="#a6ffdd" opacity="0.82" />
+        <circle cx="44" cy="44" r="33.2" fill="none" stroke="url(#iconBorderGrad)" stroke-width="1.25" opacity="0.92" />
+        <ellipse cx="44" cy="44" rx="29.5" ry="13.8" transform="rotate(30 44 44)" fill="none" stroke="#8ceeff" stroke-width="0.68" opacity="0.30" />
+        <ellipse cx="44" cy="44" rx="29.5" ry="13.8" transform="rotate(-30 44 44)" fill="none" stroke="#ffe194" stroke-width="0.68" opacity="0.28" />
+        <g stroke="#eafcff" stroke-linecap="round" stroke-linejoin="round" filter="url(#strutGlow)">
+          <polygon points="44,19 65.65,31.5 65.65,56.5 44,69 22.35,56.5 22.35,31.5" fill="none" stroke-width="1.95" opacity="0.90" />
+          <line x1="44" y1="19" x2="44" y2="69" stroke-width="1.75" opacity="0.84" />
+          <line x1="22.35" y1="31.5" x2="65.65" y2="56.5" stroke-width="1.75" opacity="0.84" />
+          <line x1="65.65" y1="31.5" x2="22.35" y2="56.5" stroke-width="1.75" opacity="0.84" />
+        </g>
+        <g filter="url(#starBloom)">
+          <circle cx="44" cy="19" r="8.6" fill="url(#starCyan)" /><circle cx="44" cy="19" r="3.1" fill="#ffffff" />
+          <circle cx="65.65" cy="31.5" r="8.6" fill="url(#starGold)" /><circle cx="65.65" cy="31.5" r="3.1" fill="#ffffff" />
+          <circle cx="65.65" cy="56.5" r="8.6" fill="url(#starCyan)" /><circle cx="65.65" cy="56.5" r="3.1" fill="#ffffff" />
+          <circle cx="44" cy="69" r="8.6" fill="url(#starGold)" /><circle cx="44" cy="69" r="3.1" fill="#ffffff" />
+          <circle cx="22.35" cy="56.5" r="8.6" fill="url(#starViolet)" /><circle cx="22.35" cy="56.5" r="3.1" fill="#ffffff" />
+          <circle cx="22.35" cy="31.5" r="8.6" fill="url(#starEmerald)" /><circle cx="22.35" cy="31.5" r="3.1" fill="#ffffff" />
+        </g>
+        <g filter="url(#coreBloom)">
+          <circle cx="44" cy="44" r="14.2" fill="url(#coreGlow)">
+            <animate attributeName="r" values="13.4;15.0;13.4" dur="4.2s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="44" cy="44" r="8.6" fill="none" stroke="#7cf6ff" stroke-width="1.4" opacity="0.92" />
+          <circle cx="44" cy="44" r="5.9" fill="#ffffff" />
+        </g>
+      </g>
+    </g>
+
+    <line x1="146" y1="24" x2="146" y2="120" stroke="url(#divGrad)" stroke-width="0.95" />
+    <circle cx="146" cy="72" r="5.2" fill="url(#natFlareGold)" opacity="0.82" />
+    <line x1="139" y1="72" x2="153" y2="72" stroke="url(#rayH)" stroke-width="0.55" />
+    <circle cx="146" cy="72" r="0.95" fill="#ffffff" />
+
+    <g font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif">
+      <text x="162" y="38" font-size="10.8" font-weight="800" letter-spacing="1.3" fill="#ffe49e">COMMERCIAL MICROSOFT STORE EDITION, WINDOWS 10 &amp; 11</text>
+      <text x="162" y="68" font-size="18.6" font-weight="800" fill="url(#titleGrad)">Artificial Intelligence Desktop Pro</text>
+      <text x="162" y="93" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="11.6" font-weight="600" fill="#bceeff">Deep Learning, LLMs, Frontier AI &amp; Quantum Computing (Version 3)</text>
+
+      <g transform="translate(162, 106)">
+        <rect x="0" y="0" width="96" height="22" rx="11" fill="rgba(255,214,102,0.16)" stroke="rgba(255,220,126,0.62)" stroke-width="1" />
+        <text x="48" y="14.8" text-anchor="middle" font-family="Consolas, monospace" font-size="10.4" font-weight="700" fill="#fff0c0">VERSION 3</text>
+
+        <rect x="104" y="0" width="148" height="22" rx="11" fill="rgba(0,229,255,0.14)" stroke="rgba(92,230,255,0.54)" stroke-width="1" />
+        <text x="178" y="14.8" text-anchor="middle" font-size="10.4" font-weight="700" fill="#bdf6ff">Under Development</text>
+
+        <rect x="260" y="0" width="146" height="22" rx="11" fill="rgba(84,240,184,0.14)" stroke="rgba(84,240,184,0.56)" stroke-width="1" />
+        <text x="333" y="14.8" text-anchor="middle" font-size="10.4" font-weight="700" fill="#c0ffe9">EL &amp; EN, Commercial</text>
+      </g>
+    </g>
+
+    <rect x="590" y="20" width="270" height="104" rx="20" fill="url(#iconBorderGrad)" />
+    <g clip-path="url(#pillClip)">
+      <rect x="592" y="22" width="266" height="100" rx="18" fill="url(#storePillBg)" />
+      <rect x="596" y="26" width="258" height="92" rx="14" fill="none" stroke="rgba(255, 234, 178, 0.24)" stroke-width="1" />
+      <rect x="500" y="22" width="96" height="100" fill="url(#sheenGrad)" transform="skewX(-20)">
+        <animate attributeName="x" from="500" to="950" dur="4.6s" repeatCount="indefinite" />
+      </rect>
+
+      <rect x="608" y="47" width="48" height="48" rx="13" fill="rgba(16, 48, 96, 0.72)" stroke="rgba(132, 236, 255, 0.42)" stroke-width="1.1" />
+      <g transform="translate(616, 54)">
+        <path d="M10.5 9.5V7.2C10.5 4.3 12.9 2 16 2C19.1 2 21.5 4.3 21.5 7.2V9.5" fill="none" stroke="#5ed4ff" stroke-width="2.5" stroke-linecap="round" />
+        <rect x="2.2" y="9" width="27.6" height="22.8" rx="4.4" fill="#f7fbff" />
+        <rect x="8.8" y="13.4" width="6.5" height="6.5" rx="0.8" fill="#F25022" />
+        <rect x="16.7" y="13.4" width="6.5" height="6.5" rx="0.8" fill="#7FBA00" />
+        <rect x="8.8" y="21.3" width="6.5" height="6.5" rx="0.8" fill="#00A4EF" />
+        <rect x="16.7" y="21.3" width="6.5" height="6.5" rx="0.8" fill="#FFB900" />
+      </g>
+
+      <g font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif">
+        <text x="668" y="53" font-size="11.4" font-weight="700" fill="#cfeaff">Coming to Microsoft Store</text>
+        <text x="668" y="79" font-size="21.5" font-weight="800" fill="url(#titleGrad)">Pro Version 3</text>
+        <text x="668" y="101" font-size="11.2" font-weight="700" fill="#ffe294">Επίσημη Παρουσίαση (EL &amp; EN)</text>
+      </g>
+    </g>
+  </g>
+</svg>
