@@ -137,7 +137,7 @@
   </p>
   <p>
     <a href="https://pefanis27.github.io/Artificial-Intelligence-Desktop-Pro/"><img src="https://img.shields.io/badge/GitHub_Pages-Pro_3_Showcase-8b5cf6?style=flat-square&labelColor=061534" alt="GitHub Pages Desktop Pro Version 3" /></a>
-    <a href="https://www.youtube.com/watch?v=RZoWCQehVuw"><img src="https://img.shields.io/badge/YouTube_4K60-Pro_3_Presentation_(36_Ch)-dc2626?style=flat-square&labelColor=061534&logo=youtube&logoColor=ffffff" alt="Full 4K @ 60fps Presentation Desktop Pro Version 3" /></a>
+    <a href="https://www.youtube.com/watch?v=TgCjHdX_5Jc"><img src="https://img.shields.io/badge/YouTube_4K60-Pro_3_Presentation_(36_Ch)-dc2626?style=flat-square&labelColor=061534&logo=youtube&logoColor=ffffff" alt="Full 4K @ 60fps Presentation Desktop Pro Version 3" /></a>
     <a href="https://huggingface.co/spaces/pefanis27/Artificial-Intelligence-Desktop-Pro"><img src="https://img.shields.io/badge/Hugging_Face-Desktop_Pro_3-f59e0b?style=flat-square&labelColor=061534" alt="Hugging Face Space Desktop Pro Version 3" /></a>
     <a href="https://doi.org/10.5281/zenodo.25408566"><img src="https://img.shields.io/badge/Zenodo_Concept-10.5281%2Fzenodo.25408566-0284c7?style=flat-square&labelColor=061534" alt="Zenodo Concept DOI Desktop Pro" /></a>
     <a href="https://doi.org/10.5281/zenodo.25408567"><img src="https://img.shields.io/badge/Zenodo_Pro_3-10.5281%2Fzenodo.25408567-0ea5e9?style=flat-square&labelColor=061534" alt="Zenodo Version 3 DOI Desktop Pro" /></a>
@@ -192,17 +192,17 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=RZoWCQehVuw">
+      <a href="https://www.youtube.com/watch?v=TgCjHdX_5Jc">
         <img src="./assets/pro-v3-youtube-en.jpg" alt="Full 4K @ 60fps Presentation of Artificial Intelligence Desktop Pro Version 3 (English)" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=RZoWCQehVuw">Desktop Pro Version 3: Full 4K @ 60fps Presentation (EN)</a></strong>
+      <br /><strong><a href="https://www.youtube.com/watch?v=TgCjHdX_5Jc">Desktop Pro Version 3: Full 4K @ 60fps Presentation (EN)</a></strong>
       <br /><sub>36 indexed chapters spanning all 27 modules, 3D studios &amp; live Python GPU execution</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=RZoWCQehVuw">
+      <a href="https://www.youtube.com/watch?v=TgCjHdX_5Jc">
         <img src="./assets/pro-v3-youtube-el.jpg" alt="Πλήρης Παρουσίαση 4K @ 60fps του Artificial Intelligence Desktop Pro Έκδοση 3 (Ελληνικά)" width="100%" />
       </a>
-      <br /><strong><a href="https://www.youtube.com/watch?v=RZoWCQehVuw">Desktop Pro Έκδοση 3: Πλήρης Παρουσίαση 4K @ 60fps (EL)</a></strong>
+      <br /><strong><a href="https://www.youtube.com/watch?v=TgCjHdX_5Jc">Desktop Pro Έκδοση 3: Πλήρης Παρουσίαση 4K @ 60fps (EL)</a></strong>
       <br /><sub>36 χρονισμένα κεφάλαια με ελληνικούς και αγγλικούς υποτίτλους &amp; ζωντανά στούντιο</sub>
     </td>
   </tr>
@@ -243,7 +243,7 @@ Creator and Curator of **Artificial Intelligence (AI), Deep Learning, LLMs & Qua
         <li><strong>Desktop Pro Version 3 Website:</strong> <a href="https://ai-desktop-pro.pages.dev/">ai-desktop-pro.pages.dev</a> (<a href="https://ai-desktop-pro.pages.dev/?lang=el">EL</a>)</li>
         <li><strong>Desktop Pro Version 3 GitHub &amp; Pages:</strong> <a href="https://github.com/pefanis27/Artificial-Intelligence-Desktop-Pro">Repository</a>, <a href="https://pefanis27.github.io/Artificial-Intelligence-Desktop-Pro/">GitHub Pages</a></li>
         <li><strong>Desktop Pro Version 3 Hugging Face:</strong> <a href="https://huggingface.co/spaces/pefanis27/Artificial-Intelligence-Desktop-Pro">pefanis27/Artificial-Intelligence-Desktop-Pro</a></li>
-        <li><strong>Desktop Pro Version 3 YouTube (4K60):</strong> <a href="https://www.youtube.com/watch?v=RZoWCQehVuw">youtube.com/watch?v=RZoWCQehVuw</a></li>
+        <li><strong>Desktop Pro Version 3 YouTube (4K60):</strong> <a href="https://www.youtube.com/watch?v=TgCjHdX_5Jc">youtube.com/watch?v=TgCjHdX_5Jc</a></li>
         <li><strong>YouTube Channel:</strong> <a href="https://www.youtube.com/@Creating.Software.Projects">@Creating.Software.Projects</a></li>
       </ul>
     </td>
